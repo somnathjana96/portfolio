@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Somnath Jana — Web Developer</title>
+    <meta name="description"
+        content="Portfolio of Somnath Jana, a Web developer from Kolkata building fast, accessible websites." />
+    <link rel="icon"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e1e38'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='30' fill='%23f4f1ea' text-anchor='middle'%3ESJ%3C/text%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body id="top">
+    <a class="somnath-skip-link" href="#about">Skip to content</a>
+
+    <header class="somnath-site-header">
+        <nav class="somnath-nav" aria-label="Primary">
+            <a class="somnath-nav-logo" href="#top" aria-label="Somnath Jana — home">s.jana</a>
+            <ul class="somnath-nav-list">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a class="somnath-nav-cta" href="#contact">Say hello</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="somnath-hero" id="about" aria-labelledby="hero-title">
+            <div class="somnath-hero-text">
+                <p class="somnath-kicker">Web developer · Kolkata, India</p>
+                <h1 id="hero-title">
+                    Hi, I'm Somnath.<br /> I build fast, responsive websites.
+                </h1>
+                <p class="somnath-hero-intro">
+                    I'm a web developer who enjoys turning ideas into clean, easy-to-use websites. I focus on clear
+                    code, mobile-friendly layouts and good accessibility. I'm currently learning full-stack development
+                    and I'm open to internships and freelance work.
+                </p>
+                <div class="somnath-hero-actions">
+                    <a class="somnath-btn somnath-btn-solid" href="#projects">View my work</a>
+                    <a class="somnath-btn somnath-btn-ghost" href="mailto:your-email@example.com">Contact me</a>
+                </div>
+                <dl class="somnath-hero-meta">
+                    <div>
+                        <dt>Based in</dt>
+                        <dd>Kolkata, IST</dd>
+                    </div>
+                    <div>
+                        <dt>Status</dt>
+                        <dd class="somnath-status">
+                            <span class="somnath-dot" aria-hidden="true"></span>Open to work
+                        </dd>
+                    </div>
+                    <div>
+                        <dt>Currently learning</dt>
+                        <dd>JavaScript APIs</dd>
+                    </div>
+                </dl>
+            </div>
+            <div class="somnath-hero-visual">
+                <img class="somnath-portrait" src="images/profile.png" width="420" height="420" alt="" />
+            </div>
+        </section>
+
+
+        <section class="somnath-section" id="skills" aria-labelledby="skills-title">
+            <div class="somnath-section-head">
+                <p class="somnath-kicker">What I work with</p>
+                <h2 id="skills-title">Skills</h2>
+            </div>
+            <ul class="somnath-skill-grid">
+                <li class="somnath-skill-card">
+                    <h3>HTML5</h3>
+                    <p>
+                        Well-structured, semantic pages that are accessible and search-friendly.
+                    </p>
+                </li>
+                <li class="somnath-skill-card">
+                    <h3>CSS</h3>
+                    <p>
+                        Modern layouts with Flexbox and Grid.
+                    </p>
+                </li>
+                <li class="somnath-skill-card">
+                    <h3>Responsive Design</h3>
+                    <p>
+                        Websites that work smoothly on phones, tablets and desktops.
+                    </p>
+                </li>
+                <li class="somnath-skill-card">
+                    <h3>Git &amp; GitHub</h3>
+                    <p>
+                        Version control and website deployment with GitHub Pages.
+                    </p>
+                </li>
+                <li class="somnath-skill-card">
+                    <h3>JavaScript</h3>
+                    <p>
+                       Interactive features, DOM updates and API integration.
+                    </p>
+                </li>
+            </ul>
+        </section>
+
+        <section class="somnath-section" id="projects" aria-labelledby="projects-title">
+            <div class="somnath-section-head">
+                <p class="somnath-kicker">Selected work</p>
+                <h2 id="projects-title">Projects</h2>
+            </div>
+
+            <div class="somnath-project-list">
+                <article class="somnath-project">
+                    <figure class="somnath-project-media">
+                        <img src="images/project-weather.svg" width="640" height="400"
+                            alt="" />
+                    </figure>
+                    <div class="somnath-project-body">
+                        <p class="somnath-project-tag">JavaScript · API</p>
+                        <h3>Weather Now</h3>
+                        <p>
+                           A weather app that shows live conditions for any city using a public API, with clear error messages.
+                        </p>
+                        <ul class="somnath-project-links">
+                            <li>
+                                <a href="https://github.com/your-username" target="_blank" rel="noopener">GitHub ↗</a>
+                            </li>
+                            <li>
+                                <a href="#" aria-label="Live demo of Weather Now">Live demo ↗</a>
+                            </li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="somnath-project">
+                    <figure class="somnath-project-media">
+                        <img src="images/project-recipe.svg" width="640" height="400"
+                            alt="" />
+                    </figure>
+                    <div class="somnath-project-body">
+                        <p class="somnath-project-tag">JavaScript · localStorage</p>
+                        <h3>Recipe Box</h3>
+                        <p>
+                            A recipe collection with search, filters and favourites saved in the browser.
+                        </p>
+                        <ul class="somnath-project-links">
+                            <li>
+                                <a href="https://github.com/your-username" target="_blank" rel="noopener">GitHub ↗</a>
+                            </li>
+                            <li>
+                                <a href="#" aria-label="Live demo of Recipe Box">Live demo ↗</a>
+                            </li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+
+        <section class="somnath-section somnath-contact" id="contact" aria-labelledby="contact-title">
+            <div class="somnath-section-head">
+                <p class="somnath-kicker">Say hello</p>
+                <h2 id="contact-title">Let's work together.</h2>
+            </div>
+            <p class="somnath-contact-lede">
+                Have a project, an internship opening or a question? Send me an email and I'll get back to you soon.
+            </p>
+            <a class="somnath-contact-mail" href="mailto:your-email@example.com">your-email@example.com</a>
+            <ul class="somnath-socials">
+                <li>
+                    <a href="https://github.com/your-username" target="_blank" rel="noopener">GitHub</a>
+                </li>
+                <li>
+                    <a href="https://linkedin.com/in/your-username" target="_blank" rel="noopener">LinkedIn</a>
+                </li>
+                <li>
+                    <a href="https://x.com/your-username" target="_blank" rel="noopener">X / Twitter</a>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="somnath-site-footer">
+        <p>
+            © 2026 Somnath Jana. All rights reserved.
+        </p>
+        
+    </footer>
+</body>
+
+</html>
